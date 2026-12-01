@@ -29,7 +29,7 @@ npm run preview  # 本番ビルドの確認
 
 - メジャー以外の npm の更新は 1 本の PR にまとめ、CI（`.github/workflows/ci.yml` の型チェック・テスト・ビルド・E2E・依存の脆弱性の確認）が通ったら自動でマージする。マージされると、そのまま GitHub Pages に公開される
 - メジャー更新・mermaid・GitHub Actions は自動でマージしない（mermaid は SVG の見本を作り直す必要がある。AGENTS.md「mermaid の版」）
-- 公開されてから 3 日たっていない版は使わない（`minimumReleaseAge`。乗っ取られた版はたいてい数日のうちに見つかって取り下げられる）
+- 公開されてから 7 日たっていない版は使わない（`minimumReleaseAge`。乗っ取られた版はたいてい数日のうちに見つかって取り下げられる）
 
 サプライチェーン攻撃への備え:
 

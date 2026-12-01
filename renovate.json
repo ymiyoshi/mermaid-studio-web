@@ -5,7 +5,7 @@
   "schedule": ["* 0-8 * * *"],
   "rangeStrategy": "pin",
   "labels": ["依存関係"],
-  "minimumReleaseAge": "3 days",
+  "minimumReleaseAge": "7 days",
   "internalChecksFilter": "strict",
   "lockFileMaintenance": { "enabled": false },
   "packageRules": [
@@ -25,6 +25,7 @@
     {
       "description": "mermaid は SVG の対応付けに関わるので、ほかとまとめず単独の PR にし、自動でマージしない（AGENTS.md「mermaid の版」。SVG の見本を作り直すまで CI が通っても確かめたことにならない）",
       "matchPackageNames": ["mermaid"],
+      "minimumReleaseAge": "7 days",
       "groupName": null,
       "automerge": false,
       "labels": ["依存関係", "mermaid"],
