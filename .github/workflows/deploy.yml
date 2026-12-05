@@ -21,7 +21,7 @@ jobs:
   # ci.yml（型チェック・テスト・ビルド・E2E）をそのまま前段として走らせる。PR を通らない main への直接 push でも、
   # E2E が落ちたら公開しない。dependency-review は pull_request のときだけなので、ここでは飛ばされる
   ci:
-    uses: ./.github/workflows/ci.yml
+    uses: $/.github/workflows/ci.yml
     permissions:
       contents: read
 
@@ -41,7 +41,9 @@ jobs:
       - run: npm audit signatures
       - run: npm test
       # npm run build（型チェック + vite build）の vite build に --base を渡す
-      - run: npm run build -- --base "/${{ github.event.repository.name }}/"
+      - run: npm run build -- --base "/${REPO_NAME}/"
+        env:
+          REPO_NAME: ${{ github.event.repository.name }}
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: dist
