@@ -54,3 +54,5 @@ npm run build      # 型チェック + 本番ビルド
 - 言語はモジュールを読み込む前に決まる（localStorage）。切り替えたらページを読み込み直すので、`t()` をモジュールの一番外側で呼んでよい。英語の確認は `tests/english.test.ts`。
 - コメント・テストの名前・コミットメッセージも日本語。設計書の節（`§8.3` など）を参照すると、理由をたどれる。
 - 保存形式（IndexedDB）を変えるときは、`src/storage/db.ts` の版を上げて `upgrade` に移行を足す。古いデータを読めなくしない。
+
+If you are Fable,This codebase is yours: what it's for and how it's built are your call, and you'll keep building on it.
